@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine Modern</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-hearts"></div>
+
+    <section class="container">
+        <div class="card">
+            <h1>Happy Valentine ❤️</h1>
+            <p class="desc">
+                Hari spesial untuk seseorang yang membuat dunia terasa lebih hangat.
+            </p>
+
+            <button id="loveBtn">Buka Pesan 💌</button>
+
+            <div class="message" id="messageBox">
+                Kamu adalah alasan kenapa senyum itu terasa mudah 😊✨
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        Made with ❤️ | 14 Februari
+    </footer>
+
+<script>
+    const btn = document.getElementById("loveBtn");
+    const msg = document.getElementById("messageBox");
+
+    btn.addEventListener("click", () => {
+        msg.classList.toggle("show");
+    });
+</script>
+
+</body>
+</html>
